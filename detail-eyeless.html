@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="cs" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michal Pavlů Portfolio | EyeLess</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@400..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/atyp-text" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/atyp-display" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio sticky-top">
+    <div class="container-fluid px-lg-4">
+      <a class="navbar-brand" href="index.html">MICHAL PAVLŮ</a>
+      <button class="navbar-toggler rounded-0 border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i><span data-cs="Domů" data-en="Home">Domů</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-person me-1"></i><span data-cs="O mně" data-en="About">O mně</span></a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="work.html"><i class="bi bi-grid me-1"></i><span data-cs="Práce" data-en="Work">Práce</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="archive.html"><i class="bi bi-archive me-1"></i><span data-cs="Archiv" data-en="Archive">Archiv</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="commission.html"><i class="bi bi-pencil-square me-1"></i><span data-cs="Spolupráce" data-en="Commission">Spolupráce</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope me-1"></i><span data-cs="Kontakt" data-en="Contact">Kontakt</span></a></li>
+        </ul>
+        <button id="langToggle" class="btn btn-outline-light btn-sm font-dot rounded-0" type="button"><i class="bi bi-globe2 me-1"></i><span>CZ / EN</span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <div class="container-fluid px-lg-4">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">introduction</a></li>
+          <li class="breadcrumb-item"><a href="work.html">Work</a></li>
+          <li class="breadcrumb-item active" aria-current="page">EyeLess</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container-fluid px-lg-4 py-4">
+    <div class="row g-4 mb-5 align-items-start">
+      <!-- Left Main Visual -->
+      <div class="col-lg-7">
+        <div class="art-card art-card-auto">
+          <img src="Webp/Snímek obrazovky (478).webp" class="w-100 h-auto d-block lightbox-img" alt="EyeLess Action RPG" />
+        </div>
+      </div>
+
+      <!-- Right Info Panel -->
+      <div class="col-lg-5">
+        <div class="frosted-panel p-4 d-flex flex-column justify-content-between">
+          <div>
+            <h1 class="font-dot fw-bold h4 text-white mb-3">EyeLess</h1>
+            <p class="small text-light mb-3"
+               data-cs="Prototyp rogue-like akčního RPG vyvinutý v enginu Unity, využívající techniku falešného pixelartu — kompletní 3D scéna se v reálném čase renderuje jako stylizovaný pixelart."
+               data-en="Rogue-like action RPG prototype developed in Unity using fake pixel art — a complete 3D scene rendered in real time as stylized pixel art.">
+              Prototyp rogue-like akčního RPG vyvinutý v enginu Unity, využívající techniku falešného pixelartu — kompletní 3D scéna se v reálném čase renderuje jako stylizovaný pixelart.
+            </p>
+            <p class="small text-secondary mb-3"
+               data-cs="Vizuální zpracování je inspirováno hrou Dead Cells. Projekt zahrnuje návrh hlavního hrdiny, nepřátel (např. trojnohé oko), izometrického prostředí lesní svatyně a vlastní soubojové mechaniky."
+               data-en="Visually inspired by Dead Cells. Includes character and enemy designs (such as the three-legged eye), an isometric forest shrine environment, and custom combat mechanics.">
+              Vizuální zpracování je inspirováno hrou Dead Cells. Projekt zahrnuje návrh hlavního hrdiny, nepřátel (např. trojnohé oko), izometrického prostředí lesní svatyně a vlastní soubojové mechaniky.
+            </p>
+            <p class="small text-secondary mb-3">
+              <strong class="text-light">2024</strong> — Unity Engine, Blender, Shader Graph
+            </p>
+            <a href="https://play.unity.com/en/games/7cd46097-b611-495b-9c2d-feeff06f9b6a/htmlverze" target="_blank" rel="noopener" class="btn btn-light btn-dot">
+              Play HTML Build
+            </a>
+          </div>
+          <div class="d-flex flex-wrap justify-content-between gap-2 pt-3 mt-4 border-top border-secondary">
+            <a href="detail-lifeif.html" class="btn btn-outline-secondary btn-dot" data-cs="Předchozí" data-en="Previous">Předchozí</a>
+            <a href="work.html" class="btn btn-outline-light btn-dot" data-cs="Všechny práce" data-en="All Work">Všechny práce</a>
+            <a href="detail-gamejam.html" class="btn btn-light btn-dot" data-cs="Další" data-en="Next">Další</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery 1: Gameplay Screenshots -->
+    <section class="mb-5">
+      <h2 class="section-title" data-cs="Záběry ze hry" data-en="Gameplay Screenshots">Záběry ze hry</h2>
+      <div class="row g-4 align-items-start">
+        <div class="col-md-6">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Snímek obrazovky (464).webp" class="card-img-top lightbox-img" alt="EyeLess — Herní prostředí 01" />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Snímek obrazovky (480).webp" class="card-img-top lightbox-img" alt="EyeLess — Herní prostředí 02" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery 2: 3D Models & Environment Assets -->
+    <section>
+      <h2 class="section-title" data-cs="3D modely, postavy & prostředí" data-en="3D Models, Characters & Environment">3D modely, postavy & prostředí</h2>
+      <div class="row g-4 align-items-start">
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Mage.webp" class="card-img-top lightbox-img" alt="Postava mága — 3D model" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Standard.webp" class="card-img-top lightbox-img" alt="Nepřítel — 3D model" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Tank_02.webp" class="card-img-top lightbox-img" alt="Lesní svatyně — 3D modul" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/HOUSE.003.webp" class="card-img-top lightbox-img" alt="Dřevěná stavba 01 — 3D modul" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/HOUSE.005.webp" class="card-img-top lightbox-img" alt="Dřevěná stavba 02 — 3D modul" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Hut_UP.webp" class="card-img-top lightbox-img" alt="Chýše (horní část) — 3D modul" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Hut_DOWN.webp" class="card-img-top lightbox-img" alt="Chýše (základna) — 3D modul" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/Shrine.webp" class="card-img-top lightbox-img" alt="Izometrický blok — korupce" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card art-card art-card-auto">
+            <img src="Webp/CUBE_GRASS.webp" class="card-img-top lightbox-img" alt="Izometrický blok — tráva" />
+          </div>
+        </div>
+       
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="imageLightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content modal-content-dark">
+        <div class="modal-header">
+          <h5 class="modal-title font-dot fw-bold" id="lightboxTitle">Preview</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0 text-center bg-black">
+          <img id="lightboxImg" src="" class="img-fluid" style="max-height:82vh;" alt="Full preview" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-portfolio">
+    <div class="container-fluid px-lg-4 d-flex justify-content-between">
+      <span class="font-dot fw-bold text-light">© 2025–2026 Michal Pavlů</span>
+      <span>EyeLess</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      let lang = "cs";
+      try { lang = localStorage.getItem("portfolioLang") || "cs"; } catch (e) {}
+      function applyLang(l) {
+        document.documentElement.lang = l;
+        document.querySelectorAll("[data-cs][data-en]").forEach(el => {
+          el.textContent = el.getAttribute(l === "en" ? "data-en" : "data-cs");
+        });
+        const btn = document.getElementById("langToggle");
+        if (btn) {
+          const label = btn.querySelector("span");
+          if (label) {
+            label.textContent = l === "en" ? "EN / CZ" : "CZ / EN";
+          } else {
+            btn.textContent = l === "en" ? "EN / CZ" : "CZ / EN";
+          }
+        }
+      }
+      applyLang(lang);
+      const toggle = document.getElementById("langToggle");
+      if (toggle) {
+        toggle.addEventListener("click", () => {
+          lang = lang === "cs" ? "en" : "cs";
+          try { localStorage.setItem("portfolioLang", lang); } catch (e) {}
+          applyLang(lang);
+        });
+      }
+
+      const lbEl = document.getElementById("imageLightbox");
+      if (lbEl) {
+        const lbModal = new bootstrap.Modal(lbEl);
+        document.querySelectorAll(".lightbox-img").forEach(img => {
+          img.addEventListener("click", () => {
+            document.getElementById("lightboxImg").src = img.src;
+            document.getElementById("lightboxTitle").textContent = img.alt || "Preview";
+            lbModal.show();
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
